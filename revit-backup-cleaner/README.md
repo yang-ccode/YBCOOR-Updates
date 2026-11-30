@@ -1,14 +1,19 @@
-# Revit Backup Cleaner 1.0.0
+# Revit Backup Cleaner 1.0.1
 
 Tool Windows 64-bit để xem trước, chọn và dọn các file backup Revit dạng `TênModel.0001.rvt`, `TênModel.0002.rvt`… Giao diện tiếng Việt, chạy độc lập, không cần cài Revit hoặc .NET.
 
-## Tải và chạy
+## Tải và cài đặt
 
-1. [Tải RevitBackupCleaner-win-x64.zip](https://github.com/yang-ccode/YBCOOR-Updates/releases/download/revit-backup-cleaner-v1.0.0/RevitBackupCleaner-win-x64.zip).
-2. Giải nén **toàn bộ** ZIP vào một folder riêng.
-3. Mở `RevitBackupCleaner.exe` trong folder vừa giải nén. Giữ các file đi kèm cạnh EXE.
+1. [Tải RevitBackupCleaner-Setup-1.0.1-win-x64.exe](https://github.com/yang-ccode/YBCOOR-Updates/releases/download/revit-backup-cleaner-v1.0.1/RevitBackupCleaner-Setup-1.0.1-win-x64.exe).
+2. Chạy bộ cài. Mặc định cài cho tài khoản hiện tại tại `%LOCALAPPDATA%\Programs\YBCOOR\RevitBackupCleaner`, không cần quyền quản trị.
+3. Giữ chọn **Create a Desktop shortcut** để tạo lối tắt ngoài Desktop. Bộ cài cũng tạo shortcut Start Menu, kèm icon riêng.
+4. Mở **Revit Backup Cleaner** từ Desktop hoặc Start Menu.
 
-[Trang phát hành](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/revit-backup-cleaner-v1.0.0) có file SHA-256 để đối chiếu gói tải về.
+[Trang phát hành](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/revit-backup-cleaner-v1.0.1) có file SHA-256 để đối chiếu bộ cài tải về.
+
+Gỡ cài đặt trong **Windows Settings → Apps → Installed apps / Apps & features → Revit Backup Cleaner → Uninstall**. Bộ gỡ không dọn folder cách ly/backup trong thư mục dự án.
+
+Bản ZIP 1.0.0 trước đây là portable: giải nén rồi chạy, không tự tạo shortcut hoặc mục gỡ cài đặt. Bản 1.0.1 này là bộ cài đặt.
 
 ## Dọn backup
 
@@ -51,3 +56,5 @@ Tool giữ cấu trúc folder tương đối và ghi nhật ký trước khi di 
 Bản 1.0.0 đã qua 22 kiểm tra trên file mẫu: nhận diện tên, quét folder con, giữ backup, lọc tuổi, cách ly/phục hồi, chống ghi đè, file thay đổi, file bị khóa, hủy, xóa, xử lý tiếp sau lỗi và kiểm tra nhật ký. Giao diện đã được kiểm tra khởi tạo, quét, chọn file, lọc và vô hiệu hóa danh sách khi đổi folder.
 
 Chưa kiểm thử trên model thật hoặc ổ mạng dự án. Tool này chạy độc lập và không tham gia các kênh cập nhật Revit đã ký của repo.
+
+Bản cài 1.0.1 đã được thử cài/gỡ im lặng trong thư mục test, kiểm tra EXE sau cài, .NET runtime, phiên bản, icon và mục gỡ cài đặt. Giao diện đã được kiểm tra lại với icon mới.
