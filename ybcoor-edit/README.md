@@ -1,13 +1,15 @@
-# YBCOOR Edit 3.0.0 — Revit 2025 (preview)
+# YBCOOR Edit 3.1.0 — Revit 2022–2026
 
-18 chức năng API từ bộ IDD được đăng ký tại **tab YBCOOR → group Edit**. Chỉ một launcher được đăng ký; các DLL xử lý lệnh được giữ từ bộ cài lưu trữ.
+18 chức năng API từ bộ IDD được đăng ký tại **tab YBCOOR → group Edit**, tích hợp trong **YBCOOR 4.6.1**.
 
-- [Tải bộ cài ZIP](https://github.com/yang-ccode/YBCOOR-Updates/releases/download/ybcoor-edit-v3.0.0/YBCOOR_Edit_3.0.0_Revit2025.zip) — giải nén toàn bộ rồi chạy `YBCOOR_Edit_Setup_3.0.0.exe`.
-- [Release notes](releases/3.0.0.md)
-- [Hướng dẫn tiếng Việt offline](HUONG_DAN.html)
-- [Danh mục tool và checksum](catalog.json)
+Trong Revit, chọn **YBCOOR → Updates → Check Updates**, cập nhật và đóng/mở lại Revit theo thông báo. Bộ cài chung tự chọn DLL đúng năm và đăng ký Edit; không cần chạy EXE Edit riêng hoặc chép manifest thủ công.
 
-Yêu cầu Windows x64, Revit 2025 và .NET Desktop Runtime 8. Đóng Revit trước khi cài; mở lại để thấy **YBCOOR / Edit**. Bộ cài theo tài khoản hiện tại, có sao lưu manifest và vô hiệu các đăng ký IDD cũ được nhận diện. YBCOOR Revit với ID riêng và các add-in không liên quan được giữ nguyên. Đăng ký legacy trong ProgramData cần quản lý riêng nếu còn gây nút trùng.
+- [Bộ cài YBCOOR 4.6.1](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.1)
+- [Hướng dẫn tiếng Việt](HUONG_DAN.html)
+- [Danh mục và checksum](catalog.json)
+- [Thay đổi Edit 3.1.0](releases/3.1.0.md)
+
+Máy chưa có YBCOOR: tải ZIP suite, giải nén toàn bộ rồi chạy bộ cài trong gói. Revit 2022–2024 dùng .NET Framework 4.8; Revit 2025–2026 dùng .NET 8. Bộ cài giữ các thành phần hiện có của suite và sao lưu/vô hiệu các đăng ký IDD cũ được nhận diện trong thư mục add-in của tài khoản hiện tại. Đăng ký legacy trong ProgramData cần quản lý riêng nếu còn gây nút trùng.
 
 | Tool | Phạm vi |
 |---|---|
@@ -32,4 +34,6 @@ Yêu cầu Windows x64, Revit 2025 và .NET Desktop Runtime 8. Đóng Revit trư
 
 Trong ảnh bộ cũ, Tô Đầu Dầm xuất hiện hai lần cho cùng chức năng; danh mục chỉ tính một lần.
 
-Đã kiểm tra 18 command bindings, 36 icon nhỏ/lớn và 15 kiểm tra bộ cài trong sandbox. Launcher và bộ cài đã build; chưa live-test lại các lệnh trong Revit. Đây là preview cài thủ công, không thay feed stable YBCOOR/ADG/CRG. Source C# giữ riêng, không đưa vào repo Updates.
+Đã build 65 module và 5 DLL suite, kiểm tra 90 command bindings, 180 icon nhỏ/lớn, 37 kiểm tra component và 222 kiểm tra nâng cấp 4.6.0 → 4.6.1 trong sandbox. Chưa live-test lại 18 lệnh trên mô hình Revit ở cả năm phiên bản. Source C# giữ trong repo Private.
+
+Bản [preview 3.0.0 cho Revit 2025](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/ybcoor-edit-v3.0.0) được lưu làm lịch sử. Bộ cài chung tự nâng Edit 3.0.0 lên 3.1.0.
