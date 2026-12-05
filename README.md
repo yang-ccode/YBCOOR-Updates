@@ -8,3 +8,7 @@ Users install once, then receive an in-Revit notification. Nothing downloads or 
 ## YBCOOR Edit — Revit 2025 (preview)
 
 18 tools from IDD, registered under **YBCOOR → Edit**. [Download and Vietnamese guide](ybcoor-edit/README.md). Manual preview channel; the existing stable update feeds are unchanged.
+
+## YBCOOR 4.6.1 — Edit tích hợp
+
+18 tool Edit có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.1).
