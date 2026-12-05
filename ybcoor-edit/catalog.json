@@ -2,23 +2,30 @@
   "schema": 1,
   "component": "ybcoor-edit",
   "name": "YBCOOR Edit",
-  "version": "3.0.0",
-  "channel": "preview",
+  "version": "3.1.0",
+  "channel": "stable",
   "revitYears": [
-    2025
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "ribbon": {
     "tab": "YBCOOR",
     "panel": "Edit"
   },
-  "installation": "manual",
+  "installation": "ybcoor-suite-update",
   "sourcePublished": false,
   "uniqueCommands": 18,
   "registeredApplications": 1,
   "validation": {
-    "commandBindingsVerified": 18,
-    "frozenIconsVerified": 36,
-    "sandboxInstallerChecks": 15,
+    "moduleBuildsVerified": 65,
+    "suiteBuildsVerified": 5,
+    "commandBindingsVerified": 90,
+    "frozenIconsVerified": 180,
+    "sandboxInstallerChecks": 37,
+    "suiteUpgradeChecks": 222,
     "liveRevitTested": false
   },
   "tools": [
@@ -204,6 +211,13 @@
     }
   ],
   "package": {
+    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/v4.6.1/YBCOOR_4.6.1_Revit2022-2026.zip",
+    "sha256": "938f811528b44510381f0b5628d948dc58e537e293a08ebb38ff64c3942fb09d",
+    "sizeBytes": 74292360,
+    "releaseTag": "v4.6.1"
+  },
+  "suiteVersion": "4.6.1",
+  "previousPreview": {
     "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/ybcoor-edit-v3.0.0/YBCOOR_Edit_3.0.0_Revit2025.zip",
     "sha256": "15726597eb9ac76014264d0d33ecbe486804e0a882e0e8aff18acf27aa38a312",
     "sizeBytes": 4342111,
