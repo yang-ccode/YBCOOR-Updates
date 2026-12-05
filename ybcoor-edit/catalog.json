@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "component": "ybcoor-edit",
+  "name": "YBCOOR Edit",
+  "version": "3.0.0",
+  "channel": "preview",
+  "revitYears": [
+    2025
+  ],
+  "ribbon": {
+    "tab": "YBCOOR",
+    "panel": "Edit"
+  },
+  "installation": "manual",
+  "sourcePublished": false,
+  "uniqueCommands": 18,
+  "registeredApplications": 1,
+  "validation": {
+    "commandBindingsVerified": 18,
+    "frozenIconsVerified": 36,
+    "sandboxInstallerChecks": 15,
+    "liveRevitTested": false
+  },
+  "tools": [
+    {
+      "id": "IDD_BoTruRebar",
+      "title": "Bo Tru Rebar",
+      "assemblyPath": "BoTruRebar.Revit/BoTruRebar.Revit.dll",
+      "command": "BoTruRebar.Revit.Commands.DrawBoTruRebarCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Vẽ thép bổ trụ từ Structural Framing theo bảng W/H.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_LanhToRebar",
+      "title": "Lanh To Rebar",
+      "assemblyPath": "LanhToRebar.Revit/LanhToRebar.Revit.dll",
+      "command": "LanhToRebar.Revit.Commands.DrawLanhToRebarCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Vẽ thép lanh tô theo kích thước và rule cấu tạo.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_RebarFoundation",
+      "title": "Rebar Foundation",
+      "assemblyPath": "RebarFoundation.Revit/RebarFoundation.Revit.dll",
+      "command": "RebarFoundation.Revit.Commands.DrawFoundationRebarCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Vẽ thép móng từ các Structural Foundation được chọn.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_PaintBeamIntersections",
+      "title": "Tô Đầu Dầm",
+      "assemblyPath": "BeamIntersectPainter/BeamIntersectPainter.dll",
+      "command": "BeamIntersectPainter.PaintSelectedBeams",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Tô màu hai mặt đầu dầm giao cắt.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_ShowRebar",
+      "title": "Hiện Rebar",
+      "assemblyPath": "ShowRebar/ShowRebar.dll",
+      "command": "ShowRebar.Cmd_ShowRebarUnobscuredInActiveView",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Hiển thị Rebar trong view hiện hành và bật Unobscured.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_HideRebar",
+      "title": "Ẩn Rebar",
+      "assemblyPath": "ShowRebar/ShowRebar.dll",
+      "command": "ShowRebar.Cmd_HideRebarInActiveView",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Ẩn toàn bộ Rebar đang hiển thị trong view hiện hành.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_FilterRebar",
+      "title": "Lọc Rebar",
+      "assemblyPath": "ShowRebar/ShowRebar.dll",
+      "command": "ShowRebar.Cmd_FilterStructuralRebar",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Lọc và chọn toàn bộ Structural Rebar trong view hiện hành.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_SelectRebarView",
+      "title": "Select Rebar",
+      "assemblyPath": "ShowRebar/ShowRebar.dll",
+      "command": "ShowRebar.Cmd_SelectRebarInActiveView",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Chọn toàn bộ Rebar đang thấy trong view hiện hành.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_SelectReinforcement",
+      "title": "Quét Chọn Rebar",
+      "assemblyPath": "SelectRebar/SelectRebar.dll",
+      "command": "SelectRebar.SelectRebar",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Quét vùng để chọn Rebar, Rebar In System và Area Reinforcement.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_ClearDaiXoan",
+      "title": "Bỏ Tick Dai Xoan",
+      "assemblyPath": "RebarHook.Revit/RebarHook.Revit.dll",
+      "command": "RebarHook.Revit.Commands.ClearDaiXoanCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Bỏ tick tham biến TS_IsDaiXoan cho toàn bộ Structural Rebar trong project.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_RebarHook",
+      "title": "Rebar Hook",
+      "assemblyPath": "RebarHook.Revit/RebarHook.Revit.dll",
+      "command": "RebarHook.Revit.Commands.RebarHookCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Quản lý chiều dài Hook Type và kiểm tra hoặc đổi hook trên Rebar.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_HostLevelRebar",
+      "title": "Host Level Rebar",
+      "assemblyPath": "RebarHook.Revit/RebarHook.Revit.dll",
+      "command": "RebarHook.Revit.Commands.HostLevelRebarCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Thống kê và cập nhật Host Level cho Rebar.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_AotuPaint",
+      "title": "Side Coffa",
+      "assemblyPath": "AotuPaintFramework/AotuPaintFramework.dll",
+      "command": "AotuPaintFramework.Commands.StartupCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Tô vật liệu cho các mặt coffa theo workflow AotuPaintFramework.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_ProcessingFramework",
+      "title": "Processing Framework",
+      "assemblyPath": "ProcessingFramework/ProcessingFramework.dll",
+      "command": "ProcessingFramework.Commands.StartupCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Gán TS_SoCauKien cho Equipment theo các mặt phẳng tham chiếu được pick.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_DetailItem",
+      "title": "Detail Item",
+      "assemblyPath": "DetailItem/DetailItem.dll",
+      "command": "DetailItem.Command",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Lọc Detail Item toàn dự án theo tham biến và chọn nhanh phần tử.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "IDD_CheckRebar",
+      "title": "Check Rebar",
+      "assemblyPath": "RebarClassification/RebarClassification.Revit.dll",
+      "command": "RebarClassification.Revit.Commands.CheckRebarClassificationCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Phân loại Rebar theo đường kính.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "CalculateProfileArea",
+      "title": "Tính Gờ Chỉ",
+      "assemblyPath": "ProfileAreaCalculator/ProfileAreaCalculator.dll",
+      "command": "ProfileAreaCalculator.CalculateProfileAreaCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Tính diện tích profile, chiều dài gờ chỉ và xuất dữ liệu.",
+      "sourceStatus": "original-retained-privately"
+    },
+    {
+      "id": "ProcessProfileExcel",
+      "title": "Xử Lý Excel",
+      "assemblyPath": "ProfileAreaCalculator/ProfileAreaCalculator.dll",
+      "command": "ProfileAreaCalculator.ProcessExcelCommand",
+      "ribbonTab": "YBCOOR",
+      "ribbonPanel": "Edit",
+      "description": "Load Excel, chọn sheet, xem trước và xử lý dữ liệu trùng.",
+      "sourceStatus": "original-retained-privately"
+    }
+  ],
+  "package": {
+    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/ybcoor-edit-v3.0.0/YBCOOR_Edit_3.0.0_Revit2025.zip",
+    "sha256": "15726597eb9ac76014264d0d33ecbe486804e0a882e0e8aff18acf27aa38a312",
+    "sizeBytes": 4342111,
+    "releaseTag": "ybcoor-edit-v3.0.0"
+  }
+}

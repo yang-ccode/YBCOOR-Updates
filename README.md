@@ -1,6 +1,10 @@
 YBCOOR Updates
 ==============
 
-This public repository contains only compiled installers and a signed update feed. The Revit C# source remains private.
+This public repository contains compiled installers, tool catalogs, user documentation and signed update feeds. The Revit C# source remains private.
 
 Users install once, then receive an in-Revit notification. Nothing downloads or installs until the user clicks Update. No GitHub account is required. Reopen Revit to load a new version.
+
+## YBCOOR Edit — Revit 2025 (preview)
+
+18 tools from IDD, registered under **YBCOOR → Edit**. [Download and Vietnamese guide](ybcoor-edit/README.md). Manual preview channel; the existing stable update feeds are unchanged.
