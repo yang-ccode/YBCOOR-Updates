@@ -1,39 +1,37 @@
-# YBCOOR Edit 3.1.0 — Revit 2022–2026
+# YBCOOR Edit / Architect 3.1.1 — Revit 2022–2026
 
-18 chức năng API từ bộ IDD được đăng ký tại **tab YBCOOR → group Edit**, tích hợp trong **YBCOOR 4.6.1**.
+Tích hợp trong **YBCOOR 4.6.2**. Cả hai group đều dùng menu xổ xuống:
 
-Trong Revit, chọn **YBCOOR → Updates → Check Updates**, cập nhật và đóng/mở lại Revit theo thông báo. Bộ cài chung tự chọn DLL đúng năm và đăng ký Edit; không cần chạy EXE Edit riêng hoặc chép manifest thủ công.
+- **Edit → Edit:** 13 lệnh chỉnh sửa và quản lý thép, coffa, Detail Item.
+- **Architect → Architect:** Tính Gờ Chỉ và Xử Lý Excel.
 
-- [Bộ cài YBCOOR 4.6.1](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.1)
+Đã bỏ ba nút Bổ Trụ Rebar, Lanh Tô Rebar và Rebar Foundation khỏi ribbon. Icon menu và lệnh dùng nền xanh, nét trắng đồng bộ với các group YBCOOR. Đã sửa đường dẫn module của Check Rebar.
+
+Trong Revit, chọn **YBCOOR → Updates → Check Updates**, cập nhật và mở lại Revit theo thông báo. Bộ cài chung tự chọn DLL đúng năm; không cần cài Edit riêng hoặc chép manifest thủ công.
+
+- [Bộ cài YBCOOR 4.6.2](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.2)
 - [Hướng dẫn tiếng Việt](HUONG_DAN.html)
 - [Danh mục và checksum](catalog.json)
-- [Thay đổi Edit 3.1.0](releases/3.1.0.md)
+- [Thay đổi Edit 3.1.1](releases/3.1.1.md)
 
-Máy chưa có YBCOOR: tải ZIP suite, giải nén toàn bộ rồi chạy bộ cài trong gói. Revit 2022–2024 dùng .NET Framework 4.8; Revit 2025–2026 dùng .NET 8. Bộ cài giữ các thành phần hiện có của suite và sao lưu/vô hiệu các đăng ký IDD cũ được nhận diện trong thư mục add-in của tài khoản hiện tại. Đăng ký legacy trong ProgramData cần quản lý riêng nếu còn gây nút trùng.
+Máy chưa có YBCOOR: tải ZIP suite, giải nén toàn bộ rồi chạy bộ cài trong gói. Revit 2022–2024 dùng .NET Framework 4.8; Revit 2025–2026 dùng .NET 8. Bộ cài giữ các thành phần hiện có và sao lưu/vô hiệu đăng ký IDD cũ được nhận diện trong thư mục add-in của tài khoản hiện tại.
 
-| Tool | Phạm vi |
-|---|---|
-| Bo Tru Rebar | Vẽ thép bổ trụ từ Structural Framing theo bảng W/H. |
-| Lanh To Rebar | Vẽ thép lanh tô theo kích thước và rule cấu tạo. |
-| Rebar Foundation | Vẽ thép móng từ các Structural Foundation được chọn. |
-| Tô Đầu Dầm | Tô màu hai mặt đầu dầm giao cắt. |
-| Hiện Rebar | Hiển thị Rebar trong view hiện hành và bật Unobscured. |
-| Ẩn Rebar | Ẩn toàn bộ Rebar đang hiển thị trong view hiện hành. |
-| Lọc Rebar | Lọc và chọn toàn bộ Structural Rebar trong view hiện hành. |
-| Select Rebar | Chọn toàn bộ Rebar đang thấy trong view hiện hành. |
-| Quét Chọn Rebar | Quét vùng để chọn Rebar, Rebar In System và Area Reinforcement. |
-| Bỏ Tick Dai Xoan | Bỏ tick tham biến TS_IsDaiXoan cho toàn bộ Structural Rebar trong project. |
-| Rebar Hook | Quản lý chiều dài Hook Type và kiểm tra hoặc đổi hook trên Rebar. |
-| Host Level Rebar | Thống kê và cập nhật Host Level cho Rebar. |
-| Side Coffa | Tô vật liệu cho các mặt coffa theo workflow AotuPaintFramework. |
-| Processing Framework | Gán TS_SoCauKien cho Equipment theo các mặt phẳng tham chiếu được pick. |
-| Detail Item | Lọc Detail Item toàn dự án theo tham biến và chọn nhanh phần tử. |
-| Check Rebar | Phân loại Rebar theo đường kính. |
-| Tính Gờ Chỉ | Tính diện tích profile, chiều dài gờ chỉ và xuất dữ liệu. |
-| Xử Lý Excel | Load Excel, chọn sheet, xem trước và xử lý dữ liệu trùng. |
+| Menu | Tool | Phạm vi |
+|---|---|---|
+| Edit | Tô Đầu Dầm | Tô màu hai mặt đầu dầm giao cắt. |
+| Edit | Hiện Rebar | Hiển thị Rebar trong view hiện hành và bật Unobscured. |
+| Edit | Ẩn Rebar | Ẩn toàn bộ Rebar đang hiển thị trong view hiện hành. |
+| Edit | Lọc Rebar | Lọc và chọn toàn bộ Structural Rebar trong view hiện hành. |
+| Edit | Select Rebar | Chọn toàn bộ Rebar đang thấy trong view hiện hành. |
+| Edit | Quét Chọn Rebar | Quét vùng để chọn Rebar, Rebar In System và Area Reinforcement. |
+| Edit | Bỏ Tick Dai Xoan | Bỏ tick tham biến TS_IsDaiXoan cho toàn bộ Structural Rebar trong project. |
+| Edit | Rebar Hook | Quản lý chiều dài Hook Type và kiểm tra hoặc đổi hook trên Rebar. |
+| Edit | Host Level Rebar | Thống kê và cập nhật Host Level cho Rebar. |
+| Edit | Side Coffa | Tô vật liệu cho các mặt coffa theo workflow AotuPaintFramework. |
+| Edit | Processing Framework | Gán TS_SoCauKien cho Equipment theo các mặt phẳng tham chiếu được pick. |
+| Edit | Detail Item | Lọc Detail Item toàn dự án theo tham biến và chọn nhanh phần tử. |
+| Edit | Check Rebar | Phân loại Rebar theo đường kính. |
+| Architect | Tính Gờ Chỉ | Tính diện tích profile, chiều dài gờ chỉ và xuất dữ liệu. |
+| Architect | Xử Lý Excel | Load Excel, chọn sheet, xem trước và xử lý dữ liệu trùng. |
 
-Trong ảnh bộ cũ, Tô Đầu Dầm xuất hiện hai lần cho cùng chức năng; danh mục chỉ tính một lần.
-
-Đã build 65 module và 5 DLL suite, kiểm tra 90 command bindings, 180 icon nhỏ/lớn, 37 kiểm tra component và 222 kiểm tra nâng cấp 4.6.0 → 4.6.1 trong sandbox. Chưa live-test lại 18 lệnh trên mô hình Revit ở cả năm phiên bản. Source C# giữ trong repo Private.
-
-Bản [preview 3.0.0 cho Revit 2025](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/ybcoor-edit-v3.0.0) được lưu làm lịch sử. Bộ cài chung tự nâng Edit 3.0.0 lên 3.1.0.
+Đã build 65 module và 5 DLL suite, kiểm tra 75 command bindings, 170 icon nhỏ/lớn và 135 kiểm tra menu/layout. Chưa xác minh giao diện trực tiếp trong Revit ở lần chỉnh này. Source C# giữ trong repo Private. Các bản [3.1.0](releases/3.1.0.md) và [preview 3.0.0](releases/3.0.0.md) được giữ làm lịch sử.
