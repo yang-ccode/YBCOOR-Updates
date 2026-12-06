@@ -21,6 +21,10 @@ Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã
 
 Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.3).
 
+## YBCOOR 4.6.4 — Edit và Architect tích hợp
+
+Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.4).
+
 ## BimBeamGrid — AutoCAD (đang phát triển)
 
 Tool Auto Beam Dim cho AutoCAD, baseline v0.5.1, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
