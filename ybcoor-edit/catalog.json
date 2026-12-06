@@ -2,7 +2,7 @@
   "schema": 1,
   "component": "ybcoor-edit",
   "name": "YBCOOR Edit",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "channel": "stable",
   "revitYears": [
     2022,
@@ -36,11 +36,11 @@
     "moduleBuildsVerified": 65,
     "suiteBuildsVerified": 5,
     "commandBindingsVerified": 75,
-    "frozenIconsVerified": 170,
-    "sandboxInstallerChecks": 37,
-    "suiteUpgradeChecks": 222,
+    "sandboxInstallerChecks": 52,
+    "suiteUpgradeChecks": 232,
     "liveRevitTested": false,
-    "ribbonLayoutChecks": 135
+    "ribbonLayoutChecks": 135,
+    "detailItemLoadIsolationChecks": 25
   },
   "tools": [
     {
@@ -167,8 +167,8 @@
     {
       "id": "IDD_DetailItem",
       "title": "Detail Item",
-      "assemblyPath": "DetailItem/DetailItem.dll",
-      "command": "DetailItem.Command",
+      "assemblyPath": "DetailItem/YBCOOR.Edit.DetailItem.dll",
+      "command": "YBCOOR.Edit.DetailItem.Command",
       "ribbonTab": "YBCOOR",
       "ribbonPanel": "Edit",
       "description": "Lọc Detail Item toàn dự án theo tham biến và chọn nhanh phần tử.",
@@ -210,12 +210,12 @@
     }
   ],
   "package": {
-    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/v4.6.2/YBCOOR_4.6.2_Revit2022-2026.zip",
-    "sha256": "9332cdcd696bdcdcdd4a97042ce8023094cbc0fe852e3b744619cad139bc8228",
-    "sizeBytes": 74292450,
-    "releaseTag": "v4.6.2"
+    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/v4.6.3/YBCOOR_4.6.3_Revit2022-2026.zip",
+    "sha256": "b11f71e89c0d36fa10b22b6c5405202c43f92eb4c44376eada0278f4baa3b0aa",
+    "sizeBytes": 74292973,
+    "releaseTag": "v4.6.3"
   },
-  "suiteVersion": "4.6.2",
+  "suiteVersion": "4.6.3",
   "previousPreview": {
     "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/ybcoor-edit-v3.0.0/YBCOOR_Edit_3.0.0_Revit2025.zip",
     "sha256": "15726597eb9ac76014264d0d33ecbe486804e0a882e0e8aff18acf27aa38a312",
@@ -223,9 +223,9 @@
     "releaseTag": "ybcoor-edit-v3.0.0"
   },
   "previousSuitePackage": {
-    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/v4.6.1/YBCOOR_4.6.1_Revit2022-2026.zip",
-    "sha256": "938f811528b44510381f0b5628d948dc58e537e293a08ebb38ff64c3942fb09d",
-    "sizeBytes": 74292360,
-    "releaseTag": "v4.6.1"
+    "url": "https://github.com/yang-ccode/YBCOOR-Updates/releases/download/v4.6.2/YBCOOR_4.6.2_Revit2022-2026.zip",
+    "sha256": "9332cdcd696bdcdcdd4a97042ce8023094cbc0fe852e3b744619cad139bc8228",
+    "sizeBytes": 74292450,
+    "releaseTag": "v4.6.2"
   }
 }
