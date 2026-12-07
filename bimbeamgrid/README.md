@@ -6,20 +6,21 @@ Add-in AutoCAD đọc dầm trong bản vẽ kết cấu, đo nhịp và gối, 
 
 | Mục | Trạng thái |
 |---|---|
-| Baseline | v0.5.1 (`BimBeamGrid.dll` SHA-256 `223419231D8E…C4E2D2CA`) |
-| UI trên AutoCAD 2022 | ĐẠT, chủ tool kiểm tra tay |
-| Hồi quy tự động (Core Console 2022, 2023) | ĐẠT |
+| Bản gốc | v0.6.2 (`BimBeamGrid.dll` SHA-256 `778C5161…14342B78`): đo mặt gối bằng giao cắt hình học, quy tắc dầm đỡ dầm |
+| Bản đang phát triển | v0.6.3 (SHA-256 `934A56BB…`): thêm sửa Zoom CAD, danh sách dầm thiếu DIM gối, xử lý file Excel bị khóa |
+| Hồi quy tự động (Core Console 2022, 2023) | ĐẠT trên SH7 và SH7-C1 |
+| UI v0.6.3 | Chưa kiểm |
 | Tự động tạo DIM | **Chưa sẵn sàng sản xuất.** Mọi DIM Auto ở trạng thái CHECK, cần người xác nhận |
-| Tự động ghi Excel | **Chưa sẵn sàng sản xuất.** Chỉ ghi sau khi chọn Thứ tự Y, xem trước và xác nhận; không ghi đè file gốc |
+| Tự động ghi Excel | **Chưa sẵn sàng sản xuất.** Hiện chỉ chạy thử (dry-run), không ghi giá trị |
 
-## Việc đang làm cho v0.5.2
+Nhánh v0.5.2 đã dừng; các sửa của nó đã chuyển sang v0.6.3.
+
+## Việc còn lại
 
 | ID | Việc |
 |---|---|
-| T1 | Đo mặt gối tại cao độ mép dầm thay cho khung bao cột (cột vẽ lệch gây sai vài mm) |
-| T2 | Sửa Zoom CAD để tâm khung nhìn nằm đúng vào DIM được chọn |
-| T3 | Liệt kê dầm thiếu DIM gối để người dùng bổ sung; không tự suy giá trị |
-| T4 | Luồng Excel và test tự động chịu được file đang bị khóa (OneDrive, Excel đang mở) |
-| T5 | Chạy thử trên ít nhất một mẫu nhà khác, ghi thời gian quét và tỷ lệ OK/CHECK/BLOCKED |
+| UI | Kiểm UI tay trên AutoCAD cho Zoom, danh sách thiếu DIM gối, Excel bị khóa |
+| RULES | Chạy lại toàn bộ RulesDryRun (đang quá thời gian chờ) |
+| BEAM-ON-BEAM | Hoàn thiện quy tắc dầm đỡ dầm và các điểm chưa định nghĩa trong hợp đồng quy tắc |
 
-Danh mục máy đọc: [catalog.json](catalog.json). Source C# giữ riêng, không đưa vào repo Updates. Khi một bản được duyệt phát hành, bộ cài ZIP và release notes sẽ được thêm theo cùng cách với các tool khác.
+Danh mục máy đọc: [catalog.json](catalog.json). Source C# giữ riêng, không đưa vào repo Updates.

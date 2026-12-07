@@ -31,4 +31,4 @@ Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã
 
 ## BimBeamGrid — AutoCAD (đang phát triển)
 
-Tool Auto Beam Dim cho AutoCAD, baseline v0.5.1, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
+Tool Auto Beam Dim cho AutoCAD, bản gốc v0.6.2, đang làm v0.6.3, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.

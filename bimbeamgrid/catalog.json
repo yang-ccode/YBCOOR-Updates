@@ -3,9 +3,11 @@
   "component": "bimbeamgrid",
   "name": "BimBeamGrid (Auto Beam Dim)",
   "host": "AutoCAD",
-  "hostVersionsTested": [2022, 2023],
-  "baselineVersion": "0.5.1",
-  "nextVersion": "0.5.2",
+  "hostVersionsTested": [
+    2022,
+    2023
+  ],
+  "baselineVersion": "0.6.2",
   "channel": "development",
   "installation": "none",
   "released": false,
@@ -16,19 +18,43 @@
   },
   "baseline": {
     "file": "BimBeamGrid.dll",
-    "sha256": "223419231D8EFD6BF1BAC8CA3062787E9C7BCCB08B02C2539D9F0284C4E2D2CA",
-    "uiAcceptance": "passed-manual-owner-autocad-2022",
-    "coreConsoleRegression": "passed-2022-2023"
+    "version": "0.6.2",
+    "sha256": "778C51614FEB75C35C2D716FCAC0A84F7AEA9EE48FB933CFD6FAADDD14342B78",
+    "excelWrite": "dry-run-only"
   },
   "productionReady": {
     "autoDimCreation": false,
     "autoExcelWrite": false
   },
   "openTasks": [
-    { "id": "T1", "title": "Đo mặt gối tại cao độ mép dầm thay cho bounding box" },
-    { "id": "T2", "title": "Sửa Zoom CAD lệch tâm so với DIM" },
-    { "id": "T3", "title": "Báo cáo danh sách dầm thiếu DIM gối" },
-    { "id": "T4", "title": "Luồng Excel chịu được file bị khóa khi hash/mở" },
-    { "id": "T5", "title": "Thử trên ít nhất một mẫu nhà khác" }
+    {
+      "id": "UI",
+      "title": "Kiểm UI tay trên AutoCAD cho Zoom, danh sách thiếu DIM gối, Excel bị khóa"
+    },
+    {
+      "id": "RULES",
+      "title": "Chạy lại toàn bộ RulesDryRun (đang timeout)"
+    },
+    {
+      "id": "BEAM-ON-BEAM",
+      "title": "Hoàn thiện quy tắc dầm đỡ dầm và các điểm chưa định nghĩa trong hợp đồng quy tắc"
+    }
+  ],
+  "currentDevVersion": "0.6.3",
+  "devBuild": {
+    "version": "0.6.3",
+    "sha256Prefix": "934A56BB",
+    "coreConsoleRegression": "passed-2022-2023-SH7-SH7C1",
+    "uiAcceptance": "not-verified"
+  },
+  "testedHouses": [
+    "SH7",
+    "SH7-C1"
+  ],
+  "stoppedBranches": [
+    {
+      "version": "0.5.2",
+      "reason": "superseded; T2-T4 ported to 0.6.3"
+    }
   ]
 }
