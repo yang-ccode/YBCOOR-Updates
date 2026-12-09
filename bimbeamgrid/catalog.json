@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "component": "bimbeamgrid",
+  "name": "BimBeamGrid (Auto Beam Dim)",
+  "host": "AutoCAD",
+  "hostVersionsTested": [
+    2022,
+    2023
+  ],
+  "baselineVersion": "0.6.2",
+  "channel": "development",
+  "installation": "none",
+  "released": false,
+  "sourcePublished": false,
+  "ribbon": {
+    "tab": "YBCOOR",
+    "buttons": 2
+  },
+  "baseline": {
+    "file": "BimBeamGrid.dll",
+    "version": "0.6.2",
+    "sha256": "778C51614FEB75C35C2D716FCAC0A84F7AEA9EE48FB933CFD6FAADDD14342B78",
+    "excelWrite": "dry-run-only"
+  },
+  "productionReady": {
+    "autoDimCreation": false,
+    "autoExcelWrite": false
+  },
+  "openTasks": [
+    {
+      "id": "UI",
+      "title": "Kiểm UI tay trên AutoCAD cho Zoom, danh sách thiếu DIM gối, Excel bị khóa"
+    },
+    {
+      "id": "RULES",
+      "title": "Chạy lại toàn bộ RulesDryRun (đang timeout)"
+    },
+    {
+      "id": "BEAM-ON-BEAM",
+      "title": "Hoàn thiện quy tắc dầm đỡ dầm và các điểm chưa định nghĩa trong hợp đồng quy tắc"
+    }
+  ],
+  "currentDevVersion": "0.6.3",
+  "devBuild": {
+    "version": "0.6.3",
+    "sha256Prefix": "934A56BB",
+    "coreConsoleRegression": "passed-2022-2023-SH7-SH7C1",
+    "uiAcceptance": "not-verified"
+  },
+  "testedHouses": [
+    "SH7",
+    "SH7-C1"
+  ],
+  "stoppedBranches": [
+    {
+      "version": "0.5.2",
+      "reason": "superseded; T2-T4 ported to 0.6.3"
+    }
+  ]
+}
