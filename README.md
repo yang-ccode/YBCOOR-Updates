@@ -1,3 +1,5 @@
+<img src="assets/ybcoor-icon-128.png" alt="YBCOOR" width="64" height="64">
+
 YBCOOR Updates
 ==============
 
