@@ -40,3 +40,7 @@ Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã
 ## YBCOOR 4.6.7 — Edit và Architect tích hợp
 
 Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.7).
+
+## YBCOOR 4.6.8 — Edit và Architect tích hợp
+
+Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.8).
