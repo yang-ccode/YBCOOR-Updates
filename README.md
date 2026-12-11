@@ -7,7 +7,7 @@ Users install once, then receive an in-Revit notification. Nothing downloads or 
 
 ## Excel Rebar — Revit 2025 (preview)
 
-Quét cột, lọc parameter, highlight theo dòng và xuất mẫu Excel `Data!A16:G`. Nút **YBCOOR → Schudules → Xuất cột Excel**, có icon riêng. [Bộ cài và hướng dẫn](excel-rebar/README.md). Kênh cài riêng; các signed stable feed không thay đổi.
+Quét cột, lọc parameter, highlight theo dòng và xuất mẫu Excel `Data!A16:G`. Nút **YBCOOR → Schedules → Xuất cột Excel**, có icon riêng. [Bộ cài và hướng dẫn](excel-rebar/README.md). Kênh cài riêng; các signed stable feed không thay đổi.
 
 ## YBCOOR Edit — Revit 2025 (preview)
 

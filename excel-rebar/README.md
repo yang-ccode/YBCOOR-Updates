@@ -1,15 +1,15 @@
-# Excel Rebar 1.0.0-preview.1 — Revit 2025
+# Excel Rebar 1.0.0-preview.2 — Revit 2025
 
 Đọc thông tin cột Revit, xem trước và ghi vào mẫu Excel `Data!A16:G`. Có lọc parameter sau khi quét, highlight theo dòng và đối chiếu hình học dầm trước join/cắt.
 
 ## Tải và cài
 
-1. [Tải bộ cài ExcelRebar-Setup-1.0.0-preview.1-Revit2025.exe](https://github.com/yang-ccode/YBCOOR-Updates/releases/download/excel-rebar-v1.0.0-preview.1/ExcelRebar-Setup-1.0.0-preview.1-Revit2025.exe).
+1. [Tải bộ cài ExcelRebar-Setup-1.0.0-preview.2-Revit2025.exe](https://github.com/yang-ccode/YBCOOR-Updates/releases/download/excel-rebar-v1.0.0-preview.2/ExcelRebar-Setup-1.0.0-preview.2-Revit2025.exe).
 2. Chạy bộ cài cho tài khoản hiện tại, không cần quyền quản trị hay .NET SDK.
 3. Lưu công việc và mở lại Revit để nạp add-in.
-4. Vào **YBCOOR → Schudules → Xuất cột Excel**. Nút có icon cột, mũi tên và bảng Excel. Tên group `Schudules` giữ đúng theo quy ước được yêu cầu.
+4. Vào **YBCOOR → Schedules → Xuất cột Excel**. Nút có icon cột, mũi tên và bảng Excel.
 
-[Trang phát hành](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/excel-rebar-v1.0.0-preview.1) có bản ZIP cùng file `SHA256SUMS.txt`. Bộ cài và DLL chưa ký Authenticode. Gỡ tại Windows Settings → Apps → YBCOOR Excel Rebar.
+[Trang phát hành](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/excel-rebar-v1.0.0-preview.2) có bản ZIP cùng file `SHA256SUMS.txt`. Bộ cài và DLL chưa ký Authenticode. Gỡ tại Windows Settings → Apps → YBCOOR Excel Rebar.
 
 Đây là add-in cài riêng cho **Revit 2025, Windows x64**, chưa tích hợp vào kênh Check Updates đã ký của YBCOOR Suite. Không thay đổi các stable feed hiện có.
 
