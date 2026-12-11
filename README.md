@@ -5,6 +5,10 @@ This public repository contains compiled installers, tool catalogs, user documen
 
 Users install once, then receive an in-Revit notification. Nothing downloads or installs until the user clicks Update. No GitHub account is required. Reopen Revit to load a new version.
 
+## Excel Rebar — Revit 2025 (preview)
+
+Quét cột, lọc parameter, highlight theo dòng và xuất mẫu Excel `Data!A16:G`. Nút **YBCOOR → Schudules → Xuất cột Excel**, có icon riêng. [Bộ cài và hướng dẫn](excel-rebar/README.md). Kênh cài riêng; các signed stable feed không thay đổi.
+
 ## YBCOOR Edit — Revit 2025 (preview)
 
 18 tools from IDD, registered under **YBCOOR → Edit**. [Download and Vietnamese guide](ybcoor-edit/README.md). Manual preview channel; the existing stable update feeds are unchanged.
