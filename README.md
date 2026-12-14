@@ -9,6 +9,10 @@ Users install once, then receive an in-Revit notification. Nothing downloads or 
 
 Tool Auto Beam Dim cho AutoCAD, bản gốc v0.6.2, đang làm v0.6.3, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
 
+## Excel Rebar — Revit 2025 (preview)
+
+Quét cột, lọc parameter, highlight theo dòng và xuất mẫu Excel `Data!A16:G`. Nút **YBCOOR → Schedules → Xuất cột Excel**, có icon riêng. [Bộ cài và hướng dẫn](excel-rebar/README.md). Kênh cài riêng; các signed stable feed không thay đổi.
+
 ## YBCOOR Edit — Revit 2025 (preview)
 
 18 tools from IDD, registered under **YBCOOR → Edit**. [Download and Vietnamese guide](ybcoor-edit/README.md). Manual preview channel; the existing stable update feeds are unchanged.
@@ -40,3 +44,7 @@ Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã
 ## YBCOOR 4.6.7 — Edit và Architect tích hợp
 
 Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.7).
+
+## YBCOOR 4.6.8 — Edit và Architect tích hợp
+
+Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.8).
