@@ -1,3 +1,5 @@
+<img src="../assets/ybcoor-icon-128.png" alt="YBCOOR" width="48" height="48">
+
 # YBCOOR Edit / Architect 3.1.2 — Revit 2022–2026
 
 Tích hợp trong **YBCOOR 4.6.3**. Cả hai group đều dùng menu xổ xuống:
