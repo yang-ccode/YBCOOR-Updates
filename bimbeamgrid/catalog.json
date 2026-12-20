@@ -32,8 +32,8 @@
       "title": "Kiểm UI tay trên AutoCAD cho Zoom, danh sách thiếu DIM gối, Excel bị khóa"
     },
     {
-      "id": "RULES",
-      "title": "Chạy lại toàn bộ RulesDryRun (đang timeout)"
+      "id": "SPEED",
+      "title": "RulesDryRun chậm: đoạn đọc Excel/ghép dòng/áp quy tắc chiếm ~99% thời gian; chưa đo tách từng bước"
     },
     {
       "id": "BEAM-ON-BEAM",
@@ -45,7 +45,24 @@
     "version": "0.6.3",
     "sha256Prefix": "934A56BB",
     "coreConsoleRegression": "passed-2022-2023-SH7-SH7C1",
-    "uiAcceptance": "not-verified"
+    "uiAcceptance": "not-verified",
+    "rulesDryRun": {
+      "status": "passed-SH7-SH7C1",
+      "date": "2026-12-20",
+      "host": "AutoCAD 2022 Core",
+      "timeoutSec": 900,
+      "identicalToBaseline": true,
+      "seconds": {
+        "SH7": {
+          "0.6.3": 790.985,
+          "0.6.2": 863.859
+        },
+        "SH7-C1": {
+          "0.6.3": 381.125,
+          "0.6.2": 373.109
+        }
+      }
+    }
   },
   "testedHouses": [
     "SH7",
