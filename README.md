@@ -68,3 +68,7 @@ Các menu Edit và Architect có DLL riêng cho Revit 2022–2026. Người đã
 Thiết lập một lần, tách một hoặc nhiều DWG nguồn thành Phương X/Y mà không mở từng tab bản vẽ; text liên kết đi theo block. Giữ file nguồn và mặt bằng/trục, không ghi đè kết quả có sẵn. Có hai bộ DLL cho AutoCAD 2022–2024 và 2025.
 
 Giải nén ZIP, chạy Install.cmd rồi mở lại AutoCAD. YBCOOR → Edit → Tách nhiều file X/Y. Phạm vi kiểm tra native host và lưu ý tương thích được ghi trong release notes; chưa có feed tự cập nhật cho MultiWB.
+
+## YBCOOR 4.6.15 — CAD + Revit chung một bộ cài
+
+Bộ cài chung cho Revit 2022–2026 và AutoCAD 2022–2025, gồm Tách DWG theo vùng và MultiWB 1.1.0. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.15).
