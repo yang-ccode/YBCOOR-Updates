@@ -84,3 +84,7 @@ Bộ cài chung cho Revit 2022–2026 và AutoCAD 2022–2025, gồm Tách DWG t
 ## YBCOOR 4.6.18 — CAD + Revit chung một bộ cài
 
 Bộ cài chung cho Revit 2022–2026 và AutoCAD 2022–2025, gồm Tách DWG theo vùng và MultiWB 1.1.0. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.18).
+
+## YBCOOR 4.6.19 — CAD + Revit chung một bộ cài
+
+Bộ cài chung cho Revit 2022–2026 và AutoCAD 2022–2025, gồm Tách DWG theo vùng và MultiWB 1.1.0. Người đã cài YBCOOR dùng **Updates → Check Updates** để nâng cấp; không chạy bộ cài Edit riêng. Mở lại Revit sau cập nhật. [Release](https://github.com/yang-ccode/YBCOOR-Updates/releases/tag/v4.6.19).
