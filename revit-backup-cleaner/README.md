@@ -1,3 +1,5 @@
+<img src="../assets/ybcoor-icon-128.png" alt="YBCOOR" width="48" height="48">
+
 # Revit Backup Cleaner 1.0.1
 
 Tool Windows 64-bit để xem trước, chọn và dọn các file backup Revit dạng `TênModel.0001.rvt`, `TênModel.0002.rvt`… Giao diện tiếng Việt, chạy độc lập, không cần cài Revit hoặc .NET.
