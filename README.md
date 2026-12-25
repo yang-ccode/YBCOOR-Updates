@@ -7,7 +7,7 @@ Users install once, then receive an in-Revit notification. Nothing downloads or 
 
 ## BimBeamGrid — AutoCAD (đang phát triển)
 
-Tool Auto Beam Dim cho AutoCAD, bản gốc v0.6.2, đang làm v0.6.3, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
+Tool Auto Beam Dim cho AutoCAD, bản gốc v0.6.2, đang làm v0.6.9, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
 
 ## Excel Rebar — Revit 2025 (preview)
 

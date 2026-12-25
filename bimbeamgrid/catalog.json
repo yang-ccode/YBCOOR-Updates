@@ -14,7 +14,7 @@
   "sourcePublished": false,
   "ribbon": {
     "tab": "YBCOOR",
-    "buttons": 2
+    "buttons": 3
   },
   "baseline": {
     "file": "BimBeamGrid.dll",
@@ -29,40 +29,26 @@
   "openTasks": [
     {
       "id": "UI",
-      "title": "Kiểm UI tay trên AutoCAD cho Zoom, danh sách thiếu DIM gối, Excel bị khóa"
+      "title": "Kiểm riêng trên giao diện: Zoom, danh sách thiếu DIM gối, Excel bị khóa"
     },
     {
-      "id": "SPEED",
-      "title": "RulesDryRun chậm: đoạn đọc Excel/ghép dòng/áp quy tắc chiếm ~99% thời gian; chưa đo tách từng bước"
+      "id": "CONSOLE",
+      "title": "Đo console khi dầm biên lệch góc hoặc mép ngoài không rõ"
     },
     {
-      "id": "BEAM-ON-BEAM",
-      "title": "Hoàn thiện quy tắc dầm đỡ dầm và các điểm chưa định nghĩa trong hợp đồng quy tắc"
+      "id": "EXCEL",
+      "title": "Rà các dòng Excel lệch với bản vẽ trước khi xét cho ghi thật"
     }
   ],
-  "currentDevVersion": "0.6.3",
+  "currentDevVersion": "0.6.9",
   "devBuild": {
-    "version": "0.6.3",
-    "sha256Prefix": "934A56BB",
-    "coreConsoleRegression": "passed-2022-2023-SH7-SH7C1",
-    "uiAcceptance": "not-verified",
-    "rulesDryRun": {
-      "status": "passed-SH7-SH7C1",
-      "date": "2026-12-20",
-      "host": "AutoCAD 2022 Core",
-      "timeoutSec": 900,
-      "identicalToBaseline": true,
-      "seconds": {
-        "SH7": {
-          "0.6.3": 790.985,
-          "0.6.2": 863.859
-        },
-        "SH7-C1": {
-          "0.6.3": 381.125,
-          "0.6.2": 373.109
-        }
-      }
-    }
+    "version": "0.6.9",
+    "revision": "r7",
+    "sha256Prefix": "2E78FE57",
+    "date": "2026-12-25",
+    "coreConsoleRegression": "passed-2022",
+    "uiAcceptance": "passed-2022-test-copies",
+    "excelWrite": "dry-run-only"
   },
   "testedHouses": [
     "SH7",
@@ -71,7 +57,7 @@
   "stoppedBranches": [
     {
       "version": "0.5.2",
-      "reason": "superseded; T2-T4 ported to 0.6.3"
+      "reason": "superseded; fixes ported to later versions"
     }
   ]
 }
