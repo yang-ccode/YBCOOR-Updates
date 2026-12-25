@@ -5,6 +5,10 @@ This public repository contains compiled installers, tool catalogs, user documen
 
 Users install once, then receive an in-Revit notification. Nothing downloads or installs until the user clicks Update. No GitHub account is required. Reopen Revit to load a new version.
 
+## BimBeamGrid — AutoCAD (đang phát triển)
+
+Tool Auto Beam Dim cho AutoCAD, bản gốc v0.6.2, đang làm v0.6.9, chưa phát hành. [Trạng thái và việc đang làm](bimbeamgrid/README.md). Chưa có bộ cài hay feed cập nhật.
+
 ## Excel Rebar — Revit 2025 (preview)
 
 Quét cột, lọc parameter, highlight theo dòng và xuất mẫu Excel `Data!A16:G`. Nút **YBCOOR → Schedules → Xuất cột Excel**, có icon riêng. [Bộ cài và hướng dẫn](excel-rebar/README.md). Kênh cài riêng; các signed stable feed không thay đổi.

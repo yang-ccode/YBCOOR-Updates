@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "component": "bimbeamgrid",
+  "name": "BimBeamGrid (Auto Beam Dim)",
+  "host": "AutoCAD",
+  "hostVersionsTested": [
+    2022,
+    2023
+  ],
+  "baselineVersion": "0.6.2",
+  "channel": "development",
+  "installation": "none",
+  "released": false,
+  "sourcePublished": false,
+  "ribbon": {
+    "tab": "YBCOOR",
+    "buttons": 3
+  },
+  "baseline": {
+    "file": "BimBeamGrid.dll",
+    "version": "0.6.2",
+    "sha256": "778C51614FEB75C35C2D716FCAC0A84F7AEA9EE48FB933CFD6FAADDD14342B78",
+    "excelWrite": "dry-run-only"
+  },
+  "productionReady": {
+    "autoDimCreation": false,
+    "autoExcelWrite": false
+  },
+  "openTasks": [
+    {
+      "id": "UI",
+      "title": "Kiểm riêng trên giao diện: Zoom, danh sách thiếu DIM gối, Excel bị khóa"
+    },
+    {
+      "id": "CONSOLE",
+      "title": "Đo console khi dầm biên lệch góc hoặc mép ngoài không rõ"
+    },
+    {
+      "id": "EXCEL",
+      "title": "Rà các dòng Excel lệch với bản vẽ trước khi xét cho ghi thật"
+    }
+  ],
+  "currentDevVersion": "0.6.9",
+  "devBuild": {
+    "version": "0.6.9",
+    "revision": "r7",
+    "sha256Prefix": "2E78FE57",
+    "date": "2026-12-25",
+    "coreConsoleRegression": "passed-2022",
+    "uiAcceptance": "passed-2022-test-copies",
+    "excelWrite": "dry-run-only"
+  },
+  "testedHouses": [
+    "SH7",
+    "SH7-C1"
+  ],
+  "stoppedBranches": [
+    {
+      "version": "0.5.2",
+      "reason": "superseded; fixes ported to later versions"
+    }
+  ]
+}
